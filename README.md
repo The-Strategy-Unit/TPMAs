@@ -15,6 +15,13 @@ Developed originally for the [the OpenPlan hospital demand model](https://connec
 
 ## For developers
 
-Tools and products that use TPMAs should extract data from this repository where possible.
+### Reading data
 
-For example, you can directly download the [raw TPMA-lookup CSV file](https://raw.githubusercontent.com/The-Strategy-Unit/TPMAs/refs/heads/main/reference/tpma-lookup.csv) from this repo for further processing (e.g. with `read.csv()` in R).
+Tools and products that use TPMAs, should fetch data from this repository where possible, rather than storing their own local copy.
+
+For example, there's code in [the tpma-explorer repository](https://github.com/The-Strategy-Unit/tpma-explorer/blob/main/R/utils_tpmas.R) that reads the [raw TPMA-lookup CSV file](https://raw.githubusercontent.com/The-Strategy-Unit/TPMAs/refs/heads/main/reference/tpma-lookup.csv) directly from this this repo using `readr::read_csv()`.
+
+### Communication
+
+Changes to TPMAs should be communicated to relevant parties.
+For example, users of the OpenPlan hospital demand model should be notified via [the model updates section](https://connect.strategyunitwm.nhs.uk/nhp/project_information/project_plan_and_summary/model_updates.html) of the documentation website.
